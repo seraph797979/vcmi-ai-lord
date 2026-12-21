@@ -231,7 +231,8 @@ Autosaves are kept per day, so yesterday's autosave is not overwritten. A separa
 ## AI Lord mode options
 
 The AI Lord mode is set in the pre-game options. Some UI text still says "大模型" (large model); this document calls it AI Lord.
-![Uploading image.png…]()
+
+<img width="2208" height="1776" alt="VCMI_client_YIb2FflLGQ" src="https://github.com/user-attachments/assets/aa8f6e83-33fb-4fdb-b90f-7fe9e2d5c0b0" />
 
 
 ### Lord switches
