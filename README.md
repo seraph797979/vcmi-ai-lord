@@ -231,6 +231,8 @@ Autosaves are kept per day, so yesterday's autosave is not overwritten. A separa
 ## AI Lord mode options
 
 The AI Lord mode is set in the pre-game options. Some UI text still says "大模型" (large model); this document calls it AI Lord.
+![Uploading image.png…]()
+
 
 ### Lord switches
 
@@ -277,6 +279,7 @@ The following modes are currently greyed out and require a source edit and rebui
 - a compiled VCMI runtime;
 - Node.js 22 or newer, used to run the local AI service;
 - a working model API endpoint and key.
+- language setting: userdata/config/settings.json
 
 The repository does not contain original Heroes III game data or an ISO. A source release does not contain `build` artifacts or `agent/node_modules`; first-time users need to build and install the agent dependencies.
 
