@@ -46,6 +46,7 @@ AI Lord 只给战略任务：哪个英雄、做什么、去哪里、什么时候
 
 ## 领主模式选项说明
 
+<img width="2240" height="1788" alt="VCMI_client_tj9BihVJkY" src="https://github.com/user-attachments/assets/6fbd0b66-6e82-4d27-ba6a-31cee70ab2b6" />
 
 
 领主模式在开局设置里。
