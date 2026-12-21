@@ -1,0 +1,15 @@
+﻿build/
+userdata/
+tools/
+h3_sod_iso/
+_sources_unpack/
+agent/.env
+agent/.env.amd.bak
+agent/node_modules/
+agent/service.log
+agent/svc*.err
+agent/svc*.out
+dist/
+release/
+*.vsgm1
+*.log

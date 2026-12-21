@@ -1,0 +1,10 @@
+﻿# Path to your legal Heroes III game directory.
+# Usually the folder that contains Data, Maps and Mp3.
+# You may also point directly to the Data folder; VCMI resolves the parent for you.
+#
+# Example:
+#   C:\Games\Heroes3
+# Or:
+#   D:\Heroes3_Complete\Data
+#
+# Put your path on the line below:

@@ -1,0 +1,1321 @@
+[
+  {
+    "id": "first-day-explore-nearest-resource",
+    "tags": [
+      "scouting",
+      "economy",
+      "timing"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "explore",
+    "situation": "首周第一天，主城周边可见资源堆或低守卫矿",
+    "proposal": "派遣初始英雄探索该坐标，探明守卫与奖励",
+    "reason": "提前摸清周边经济点位，规划首周行动顺序",
+    "risk": "预估守卫强度高于初始部队，造成不必要兵力损失",
+    "counter": "视野已经确认守卫过强，则不主动前往探查"
+  },
+  {
+    "id": "first-week-wood-mine-capture-weak-guard",
+    "tags": [
+      "economy",
+      "timing"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "capture_mine",
+    "situation": "首周，木矿守卫偏弱，拿下可以保障建造资源",
+    "proposal": "主力英雄移动到木矿坐标执行占领",
+    "reason": "木材是前期绝大多数建筑的刚需，早拿可以解除建造卡点",
+    "risk": "战斗损耗主力兵力，影响后续清野节奏",
+    "counter": "守卫实力高于当前主力可承受损失时，暂缓占领"
+  },
+  {
+    "id": "first-week-ore-mine-capture",
+    "tags": [
+      "economy",
+      "timing"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "capture_mine",
+    "situation": "首周，矿石矿守卫强度适中，当前兵力可以低损拿下",
+    "proposal": "主力英雄前往矿石矿坐标占领",
+    "reason": "矿石配合木材支撑议会、要塞等核心建筑链",
+    "risk": "损兵后无力清理旁边高价值巢穴",
+    "counter": "接下来一天必须冲击高级兵种建筑且兵力紧张，则延后"
+  },
+  {
+    "id": "first-week-gold-mine-priority",
+    "tags": [
+      "economy",
+      "timing"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "capture_mine",
+    "situation": "首周，金矿守卫可战胜，附近没有更关键稀有矿",
+    "proposal": "派副英雄前往金矿占领",
+    "reason": "稳定每日金币收益，支撑招英雄、建造、买兵",
+    "risk": "副英雄带少量兵遭遇伏击直接阵亡",
+    "counter": "没有任何护卫兵力且守卫不确定时，不派裸副英雄去占"
+  },
+  {
+    "id": "hire-secondary-hero-scout-logistics",
+    "tags": [
+      "scouting",
+      "logistics",
+      "economy"
+    ],
+    "phase": [
+      "first-week",
+      "early"
+    ],
+    "action": "recruit_creature",
+    "situation": "首周资金宽裕，酒馆可招募副英雄用于探路运兵",
+    "proposal": "在主城酒馆招募副英雄，分配少量单位作为护卫",
+    "reason": "解放主力英雄专注战斗，副英雄承担探图、占矿、运兵",
+    "risk": "花费 2500 金币，推迟核心建筑建造",
+    "counter": "资金刚好差一点才能出关键兵种建筑时，暂缓招募"
+  },
+  {
+    "id": "main-hero-focus-combat-not-errand",
+    "tags": [
+      "discipline",
+      "logistics"
+    ],
+    "phase": [
+      "first-week",
+      "early"
+    ],
+    "action": "move_and_hold",
+    "situation": "主力英雄已经成型，周边还有零散资源待拾取",
+    "proposal": "主力原地驻守，安排副英雄去拾取资源",
+    "reason": "主力宝贵移动力应当留给清野、关键进攻，而不是跑腿",
+    "risk": "副英雄赶路途中遭遇敌方侦查英雄",
+    "counter": "没有可用副英雄且奖励价值极高时，主力自行拾取"
+  },
+  {
+    "id": "chest-gold-when-short-build",
+    "tags": [
+      "economy",
+      "timing"
+    ],
+    "phase": [
+      "first-week",
+      "early"
+    ],
+    "action": "visit_object",
+    "situation": "宝箱在安全范围内，当前紧缺金币用于建造",
+    "proposal": "英雄访问宝箱，选择金币奖励",
+    "reason": "金币可以立刻转化为建筑、兵力，解决短期卡点",
+    "risk": "放弃经验，英雄升级变慢，缺少关键技能",
+    "counter": "主力英雄距离升级只差少量经验，优先选经验"
+  },
+  {
+    "id": "chest-exp-for-main-hero",
+    "tags": [
+      "scouting",
+      "army",
+      "timing"
+    ],
+    "phase": [
+      "first-week",
+      "early"
+    ],
+    "action": "visit_object",
+    "situation": "宝箱靠近主力英雄，拿到经验即可升级获得后勤/进攻等关键技能",
+    "proposal": "主力英雄访问宝箱，选择经验",
+    "reason": "关键技能提升移动力或战斗力，长期收益更高",
+    "risk": "缺少金币，推迟本周建造计划",
+    "counter": "资金缺口会导致本周国会链断掉时，优先金币"
+  },
+  {
+    "id": "visit-windmill-early-income",
+    "tags": [
+      "economy"
+    ],
+    "phase": [
+      "first-week",
+      "early"
+    ],
+    "action": "visit_object",
+    "situation": "风车位置安全，副英雄顺路可达",
+    "proposal": "副英雄移动至风车坐标访问",
+    "reason": "风车每周稳定产出资源，属于低成本增量经济",
+    "risk": "副英雄移动耗尽，无法再执行其他占矿任务",
+    "counter": "副英雄移动点不足以完成回程或其他任务，则跳过"
+  },
+  {
+    "id": "build-town-hall-first-path",
+    "tags": [
+      "economy",
+      "building",
+      "timing"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "build_town",
+    "situation": "首周资源满足，走经济优先路线，准备升级议会",
+    "proposal": "主城建造市政厅",
+    "reason": "市政厅提升每日金币收入，是国会前置条件",
+    "risk": "跳过兵种建筑，本周兵力增长不足，容易被野怪封锁",
+    "counter": "周边野怪压力大、急需兵力清图，则先出兵种建筑"
+  },
+  {
+    "id": "build-mage-guild-level1-early",
+    "tags": [
+      "magic",
+      "building",
+      "timing"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "build_town",
+    "situation": "首周资源允许，主城还没有魔法行会",
+    "proposal": "主城建造一级魔法行会",
+    "reason": "拿到迟缓、祝福等基础魔法，大幅降低清野损耗",
+    "risk": "占用木材矿石，推迟经济或兵种建筑",
+    "counter": "本阵营是纯力量流且资源极度紧张，可以延后"
+  },
+  {
+    "id": "build-market-resource-trade",
+    "tags": [
+      "economy",
+      "building"
+    ],
+    "phase": [
+      "first-week",
+      "early"
+    ],
+    "action": "build_town",
+    "situation": "资源不均衡，缺某一种资源，市场前置条件满足",
+    "proposal": "主城建造市场",
+    "reason": "市场支持资源互换，解决单一资源短板",
+    "risk": "消耗资源，挤占兵种或经济建筑预算",
+    "counter": "资源均衡且短期不需要交换资源，暂缓建造"
+  },
+  {
+    "id": "first-week-creature-dwelling-low-tier",
+    "tags": [
+      "army",
+      "building",
+      "timing"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "build_town",
+    "situation": "首周野怪压力大，资源足够建造一级兵巢穴",
+    "proposal": "主城建造一级生物巢穴",
+    "reason": "获得每周基础兵力增长，提升清野容错",
+    "risk": "放弃经济路线，长期金币收入偏低",
+    "counter": "地图开阔、野怪很弱、优先经济扩张时，改为经济线"
+  },
+  {
+    "id": "castle-citadel-for-growth-and-defense",
+    "tags": [
+      "army",
+      "building",
+      "defence"
+    ],
+    "phase": [
+      "early"
+    ],
+    "action": "build_town",
+    "situation": "第二到第四周，准备升级要塞链提升产量与城防",
+    "proposal": "主城依次建造要塞、堡垒",
+    "reason": "提升城镇防御和生物周产量，同时是国会前置",
+    "risk": "资源投入高，延迟稀有兵种建筑",
+    "counter": "短期内就要出击夺城，资源应当留给高级巢穴时延后"
+  },
+  {
+    "id": "capitol-only-once-per-color",
+    "tags": [
+      "economy",
+      "building",
+      "long-game"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "build_town",
+    "situation": "本方还没有国会，资源与前置建筑全部齐全",
+    "proposal": "主城建造国会",
+    "reason": "国会提供高额每日金币，是经济核心；每个玩家只能一座",
+    "risk": "消耗巨大资源，本周几乎无法同时造高级兵种",
+    "counter": "马上决战、急需高级兵力，暂缓国会"
+  },
+  {
+    "id": "capture-creature-dwelling-external",
+    "tags": [
+      "army",
+      "economy",
+      "timing"
+    ],
+    "phase": [
+      "first-week",
+      "early"
+    ],
+    "action": "capture_mine",
+    "situation": "野外生物巢穴守卫可以低损拿下，路线安全",
+    "proposal": "主力英雄前往占领该野外巢穴",
+    "reason": "额外每周兵力产出，持续扩大兵力优势",
+    "risk": "损失过多兵力，本周无力再做其他扩张",
+    "counter": "巢穴产出兵种和本方阵营不匹配且价值低，则放弃"
+  },
+  {
+    "id": "secondary-hero-ferry-troops",
+    "tags": [
+      "logistics",
+      "army"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "move_and_hold",
+    "situation": "城镇新刷兵力，主力在外前线，副英雄在城镇附近",
+    "proposal": "副英雄携带新兵移动到主力可交接的坐标驻守",
+    "reason": "接力运兵，主力不用回城，保住前线节奏",
+    "risk": "运兵途中副英雄遭遇敌方拦截，兵力送掉",
+    "counter": "敌方侦查单位活跃、路线危险时，不要裸兵接力"
+  },
+  {
+    "id": "maintain-concentrated-army",
+    "tags": [
+      "army",
+      "offence",
+      "risk"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "move_and_hold",
+    "situation": "有多队兵力，准备对外扩张",
+    "proposal": "尽量把主力兵力合并到同一个英雄身上，其余只留少量守家",
+    "reason": "集中兵力才可以攻坚、压制敌方主力；分散容易逐个击破",
+    "risk": "分兵守多个点位会导致所有点位都薄弱",
+    "counter": "有明确安全的隘口必须封锁时，可以少量分兵驻守"
+  },
+  {
+    "id": "garrison-town-when-enemy-near",
+    "tags": [
+      "defence"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "retreat_to_town",
+    "situation": "敌方英雄接近己方城镇，城镇守军偏少",
+    "proposal": "就近英雄带领部队撤回城镇驻守",
+    "reason": "依托城墙防御加成，提升守城胜率",
+    "risk": "放弃外围矿点，敌方趁机占领资源点",
+    "counter": "敌方兵力明显弱于外出主力，可以主动迎击而不是回城"
+  },
+  {
+    "id": "avoid-overextend-without-safe-escape",
+    "tags": [
+      "risk",
+      "discipline",
+      "offence"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "move_and_hold",
+    "situation": "主力深入敌方一侧，回城卷轴或安全撤退路线缺失",
+    "proposal": "主力原地停止推进，不再继续深入",
+    "reason": "防止被敌方切断退路、主力被困而丢城",
+    "risk": "放弃眼前可以拿下的矿或宝物",
+    "counter": "可以在本回合拿下敌方城镇并且立刻获得新落脚点，则继续进攻"
+  },
+  {
+    "id": "attack-enemy-town-before-week-reset",
+    "tags": [
+      "offence",
+      "timing",
+      "army"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "capture_mine",
+    "situation": "预计在周日前可以攻下敌方城镇，兵力足够拿下",
+    "proposal": "主力向敌方城镇坐标移动并发起占领",
+    "reason": "周日攻下可以阻止对方本周兵种刷新产出",
+    "risk": "攻城伤亡巨大，之后无力应对敌方援军",
+    "counter": "攻城后没有兵力守住这座城，则不强行在周日进攻"
+  },
+  {
+    "id": "visit-artifact-location-safe-path",
+    "tags": [
+      "artifacts",
+      "scouting"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "visit_object",
+    "situation": "宝物点路线安全，顺路可以抵达",
+    "proposal": "英雄前往宝物坐标访问拾取",
+    "reason": "属性宝物提升英雄攻防、魔法值，长期增益",
+    "risk": "守卫强度高估不足，主力受损",
+    "counter": "宝物价值低而守卫明显过强，直接跳过"
+  },
+  {
+    "id": "treasure-artifact-high-risk-reward",
+    "tags": [
+      "artifacts",
+      "offence",
+      "risk"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "visit_object",
+    "situation": "高价值关键宝物，守卫强度很高但收益巨大",
+    "proposal": "集结主力后前往宝物点访问",
+    "reason": "例如鬼王斗篷、天使联盟组件可以改变战局",
+    "risk": "主力惨重损失，失去中期压制能力",
+    "counter": "当前正处在和敌方主力对峙的关键窗口期，暂缓寻宝"
+  },
+  {
+    "id": "scout-chokepoint-before-crossing",
+    "tags": [
+      "scouting",
+      "risk"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "explore",
+    "situation": "前方隘口、地下通道、传送门还处于迷雾中",
+    "proposal": "派遣探路副英雄探索隘口坐标",
+    "reason": "确认隘口守卫或敌方埋伏，避免主力撞伏击",
+    "risk": "副英雄在隘口被敌方截获",
+    "counter": "已经确认敌方主力远在另一侧，可以主力直接通过"
+  },
+  {
+    "id": "use-portal-as-flank-route",
+    "tags": [
+      "logistics",
+      "offence",
+      "timing"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "move_and_hold",
+    "situation": "传送门已经探明安全，可绕到敌人后方",
+    "proposal": "主力移动到传送门坐标，准备通过传送门迂回",
+    "reason": "绕开正面防线，袭击敌方后方城镇和矿点",
+    "risk": "传送出口存在埋伏风险",
+    "counter": "出口迷雾未探明、没有侦查确认，则不使用传送门迂回"
+  },
+  {
+    "id": "rare-resource-mine-for-high-tier-unit",
+    "tags": [
+      "economy",
+      "timing"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "capture_mine",
+    "situation": "本方需要硫磺/水晶/宝石/水银造七级兵种，对应矿守卫可战胜",
+    "proposal": "派遣合适英雄占领该稀有资源矿",
+    "reason": "高级兵种建筑依赖稀有资源，卡住就无法成型",
+    "risk": "为抢稀有矿牺牲大量前期兵力节奏",
+    "counter": "短期无法造出对应高级兵种，优先普通金矿木矿"
+  },
+  {
+    "id": "trade-surplus-resource-for-shortage",
+    "tags": [
+      "economy",
+      "timing"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "visit_object",
+    "situation": "市场已建造，某类资源过剩、另一类资源短缺",
+    "proposal": "英雄访问市场完成资源交换",
+    "reason": "补齐资源缺口，按时完成关键建筑",
+    "risk": "交换比例不利，长期资源总量亏损",
+    "counter": "缺口很小、下一回合自然拾取就能补齐，则不交换"
+  },
+  {
+    "id": "do-not-split-main-army-to-guard-every-mine",
+    "tags": [
+      "discipline",
+      "defence",
+      "risk"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "move_and_hold",
+    "situation": "已经占领多个矿点，担心矿被偷袭",
+    "proposal": "主力保持集中，不拆分多小队分别守矿",
+    "reason": "分兵之后每一支都弱，容易被逐个吃掉",
+    "risk": "无人看守的矿被敌方小英雄夺走",
+    "counter": "有固定安全隘口，且敌方只有一条通路，可以少量布置卡点守卫"
+  },
+  {
+    "id": "wait-for-weekly-creature-growth-before-siege",
+    "tags": [
+      "army",
+      "timing",
+      "offence"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "move_and_hold",
+    "situation": "距离周一刷新只差一两天，攻城兵力差一点才稳妥",
+    "proposal": "主力在安全位置驻守等待周一招兵",
+    "reason": "周刷新补齐兵力，降低攻城伤亡",
+    "risk": "敌方同时也会拿到本周兵力，防御变强",
+    "counter": "敌方当前城内空虚，立刻拿下收益远高于等一周，则直接进攻"
+  },
+  {
+    "id": "recruit-weekly-creatures-before-attack",
+    "tags": [
+      "army",
+      "timing"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "recruit_creature",
+    "situation": "周一刷新，城镇有可招募生物，主力即将进攻",
+    "proposal": "在城镇招募本周产出兵种，交给主力",
+    "reason": "拿到本周增量兵力再发起作战，提升胜率",
+    "risk": "花光金币，之后没有预算买魔法或应急",
+    "counter": "资金必须留给建造关键建筑时，可以少招或暂缓"
+  },
+  {
+    "id": "secondary-town-build-only-gold-flow-first",
+    "tags": [
+      "economy",
+      "building"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "build_town",
+    "situation": "刚攻下第二座城镇，短期内不打算以它为主力兵源",
+    "proposal": "副城镇优先升级议会线，不急着造高级巢穴",
+    "reason": "次要城镇优先变成稳定金币来源，不做资源黑洞",
+    "risk": "被夺回时没有本地兵力抵抗",
+    "counter": "这座副城位置关键，需要作为前线兵源基地，则补兵种建筑"
+  },
+  {
+    "id": "defend-captured-town-immediately",
+    "tags": [
+      "defence",
+      "risk"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "retreat_to_town",
+    "situation": "刚刚拿下敌方城镇，附近存在敌方英雄",
+    "proposal": "就近部队撤回新占领城镇驻守",
+    "reason": "防止敌方立刻回夺，丢掉经济据点",
+    "risk": "兵力留在副城，主力进攻力量被削弱",
+    "counter": "敌方主力距离很远，且本方主力可以随时回援，则不驻重兵"
+  },
+  {
+    "id": "exile-state-preserve-small-stack",
+    "tags": [
+      "exile",
+      "risk"
+    ],
+    "phase": [
+      "mid",
+      "late"
+    ],
+    "action": "move_and_hold",
+    "situation": "已经失去所有城镇，进入流亡状态，还有少量部队",
+    "proposal": "主力带着剩余兵力保持移动，不原地停留",
+    "reason": "流亡时一旦被抓住直接失败，持续机动寻找新城镇",
+    "risk": "到处乱跑撞上强野怪直接覆灭",
+    "counter": "视野确认前方有安全城镇可以占领，直接转向目标"
+  },
+  {
+    "id": "exile-scout-for-empty-town",
+    "tags": [
+      "exile",
+      "scouting"
+    ],
+    "phase": [
+      "mid",
+      "late"
+    ],
+    "action": "explore",
+    "situation": "流亡无城，地图上还有未探明区域",
+    "proposal": "英雄探索迷雾，寻找无人占领城镇",
+    "reason": "重新拿到城镇才能恢复经济、招兵、续局",
+    "risk": "探索途中遭遇敌方主力",
+    "counter": "已知敌方主力在整片区域巡逻，优先隐蔽绕路而不是广探"
+  },
+  {
+    "id": "exile-capture-lightly-guarded-town",
+    "tags": [
+      "exile",
+      "offence",
+      "timing"
+    ],
+    "phase": [
+      "mid",
+      "late"
+    ],
+    "action": "capture_mine",
+    "situation": "流亡状态，发现防守薄弱的空城镇，兵力足够拿下",
+    "proposal": "英雄移动至城镇坐标占领",
+    "reason": "终结流亡状态，重建经济基地",
+    "risk": "拿下之后立刻被敌方主力回攻丢掉",
+    "counter": "敌方主力一回合内可以抵达，则不要强行占领"
+  },
+  {
+    "id": "late-game-concentrate-all-before-final-clash",
+    "tags": [
+      "army",
+      "long-game",
+      "offence"
+    ],
+    "phase": [
+      "late"
+    ],
+    "action": "move_and_hold",
+    "situation": "后期决战窗口期，多个城镇有存量兵力",
+    "proposal": "使用副英雄接力，把所有兵力汇集给决战主力",
+    "reason": "最大化决战兵力，一次性压制敌方主力",
+    "risk": "所有城镇空城，敌方趁机掠夺后方",
+    "counter": "敌方已经没有剩余主力可以偷袭后方时，才全力集结"
+  },
+  {
+    "id": "late-game-visit-bonus-stat-locations",
+    "tags": [
+      "artifacts",
+      "long-game"
+    ],
+    "phase": [
+      "late"
+    ],
+    "action": "visit_object",
+    "situation": "决战前，地图上还有属性加成石碑、喷泉等点位",
+    "proposal": "决战主力顺路访问属性奖励点位",
+    "reason": "永久提升英雄属性，决战增加优势",
+    "risk": "赶路浪费回合，给对手主动进攻机会",
+    "counter": "敌方已经向本方主城移动，优先回防而不是刷属性点"
+  },
+  {
+    "id": "late-game-avoid-unnecessary-farm",
+    "tags": [
+      "discipline",
+      "long-game"
+    ],
+    "phase": [
+      "late"
+    ],
+    "action": "move_and_hold",
+    "situation": "决战临近，还有零散野怪可以打但收益很小",
+    "proposal": "主力停止清野，向敌方核心城镇移动",
+    "reason": "后期胜负取决于主力决战，小收益不值得拖慢节奏",
+    "risk": "放过的野外巢穴之后被敌方拿走",
+    "counter": "巢穴产出是七级兵种且顺路，依然可以拿下"
+  },
+  {
+    "id": "necropolis-first-week-skell-spam-build",
+    "tags": [
+      "army",
+      "building"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "build_town",
+    "situation": "仅限墓园阵营，首周资源允许建造骷髅兵巢穴",
+    "proposal": "墓园主城建造骷髅巢",
+    "reason": "墓园依靠骷髅兵积累尸体，是本阵营核心机制",
+    "risk": "完全放弃经济路线，金币紧张",
+    "counter": "地图资源极度匮乏，优先议会经济线"
+  },
+  {
+    "id": "castle-first-week-archer-priority",
+    "tags": [
+      "army",
+      "building"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "build_town",
+    "situation": "仅限城堡阵营，首周资源足够建造箭手塔",
+    "proposal": "城堡主城建造箭手塔",
+    "reason": "城堡弓箭手前期远程输出稳定，低成本清野",
+    "risk": "推迟经济建筑，扩张节奏放缓",
+    "counter": "周边全是高速近战野怪，远程收益有限时优先经济"
+  },
+  {
+    "id": "rampart-centaur-first-week",
+    "tags": [
+      "army",
+      "building"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "build_town",
+    "situation": "仅限壁垒阵营，首周资源足够建造半人马巢穴",
+    "proposal": "壁垒主城建造半人马巢穴",
+    "reason": "半人马速度高，适合前期快速清野探路",
+    "risk": "木材消耗大，卡住议会建造",
+    "counter": "木材严重短缺时，优先市场+经济路线"
+  },
+  {
+    "id": "tower-gargoyle-early-build",
+    "tags": [
+      "army",
+      "building"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "build_town",
+    "situation": "仅限塔楼阵营，首周资源允许建造石像鬼巢穴",
+    "proposal": "塔楼主城建造石像鬼巢穴",
+    "reason": "石像鬼飞行、高机动，前期探路和牵制好用",
+    "risk": "资源留给石像鬼，延后法师等强力单位建筑",
+    "counter": "开局周围远程野怪多，石像鬼容易大量损耗时延后"
+  },
+  {
+    "id": "dungeon-beholder-early",
+    "tags": [
+      "army",
+      "building"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "build_town",
+    "situation": "仅限地下城阵营，首周资源足够建造眼魔巢穴",
+    "proposal": "地下城主城建造眼魔巢穴",
+    "reason": "眼魔远程输出，前期清野效率高",
+    "risk": "水银消耗压力提前到来",
+    "counter": "水银完全没有来源时，先暂缓高级巢穴规划"
+  },
+  {
+    "id": "stronghold-goblin-first-week",
+    "tags": [
+      "army",
+      "building"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "build_town",
+    "situation": "仅限据点阵营，首周资源足够建造大耳怪巢穴",
+    "proposal": "据点主城建造大耳怪巢穴",
+    "reason": "大耳怪数量多，适合前期垫兵清野",
+    "risk": "据点经济天生弱，容易卡金币",
+    "counter": "地图金矿极少，优先经济路线"
+  },
+  {
+    "id": "fortress-lizardman-early",
+    "tags": [
+      "army",
+      "building"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "build_town",
+    "situation": "仅限要塞阵营，首周资源足够建造蜥蜴人巢穴",
+    "proposal": "要塞主城建造蜥蜴人巢穴",
+    "reason": "蜥蜴人远程，弥补要塞前期输出短板",
+    "risk": "移动慢，主力赶路节奏受拖累",
+    "counter": "周围野怪都是高速单位，优先机动规划而不是远程"
+  },
+  {
+    "id": "elemental-psychic-early",
+    "tags": [
+      "army",
+      "building"
+    ],
+    "phase": [
+      "first-week"
+    ],
+    "action": "build_town",
+    "situation": "仅限元素城阵营，首周资源足够建造精灵巢穴",
+    "proposal": "元素城主城建造精灵巢穴",
+    "reason": "精灵速度高，适合前期快速机动清图",
+    "risk": "元素城高级建筑资源需求分散，容易卡点",
+    "counter": "资源种类缺口大，优先市场和经济建筑"
+  },
+  {
+    "id": "do-not-clear-every-neutral-stack",
+    "tags": [
+      "discipline",
+      "risk"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "move_and_hold",
+    "situation": "路上遇到野怪，打赢的代价大于奖励价值",
+    "proposal": "英雄原地调整路线，绕开该野怪",
+    "reason": "保住兵力和节奏，避免得不偿失的交换",
+    "risk": "野怪挡住唯一通路，长期封锁路线",
+    "counter": "该野怪把守通往关键矿/城的唯一通道，则必须拿下"
+  },
+  {
+    "id": "avoid-carry-slow-units-on-scout-leg",
+    "tags": [
+      "discipline",
+      "logistics"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "move_and_hold",
+    "situation": "副英雄要长途探路，部队里存在低速兵种",
+    "proposal": "低速单位留在城镇驻守，探路只带高速单位",
+    "reason": "慢速兵种降低英雄每日移动距离，拖累探图效率",
+    "risk": "探路英雄遇到敌人没有足够战斗力",
+    "counter": "探路路线明确有弱野怪且需要自保，保留少量必要兵力"
+  },
+  {
+    "id": "visit-resource-pile-on-way",
+    "tags": [
+      "economy",
+      "logistics"
+    ],
+    "phase": [
+      "first-week",
+      "early"
+    ],
+    "action": "visit_object",
+    "situation": "资源堆在英雄移动路线上，顺路可达",
+    "proposal": "英雄顺路访问资源堆拾取",
+    "reason": "低成本补齐资源缺口，不用额外消耗移动力",
+    "risk": "为捡小资源偏离主线计划，错过关键目标",
+    "counter": "主线是抢周日攻城窗口，不要绕路拾取零散资源"
+  },
+  {
+    "id": "hero-return-to-town-to-refill-spells",
+    "tags": [
+      "magic",
+      "logistics"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "retreat_to_town",
+    "situation": "主力魔法值耗尽，接下来还要持续作战",
+    "proposal": "主力英雄撤回有魔法行会的城镇补充魔法",
+    "reason": "回城补魔之后可以继续用迟缓、祝福等魔法控场",
+    "risk": "放弃前线位置，敌方趁机占领外围点位",
+    "counter": "马上就要决战，敌方主力就在附近，不能后撤"
+  },
+  {
+    "id": "magic-guild-level2-when-magic-reliant",
+    "tags": [
+      "magic",
+      "building"
+    ],
+    "phase": [
+      "early"
+    ],
+    "action": "build_town",
+    "situation": "本方英雄是法师向，资源充足，可以升二级魔法行会",
+    "proposal": "主城建造二级魔法行会",
+    "reason": "拿到更多控制、输出魔法，提升清野与对战上限",
+    "risk": "资源投入挤占兵力或经济建筑",
+    "counter": "本方是纯力量英雄、几乎不依赖魔法，暂缓升级"
+  },
+  {
+    "id": "defend-bottleneck-with-small-garrison",
+    "tags": [
+      "defence",
+      "risk"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "move_and_hold",
+    "situation": "存在狭窄隘口，敌方只能单线通过",
+    "proposal": "安排少量部队驻守隘口坐标",
+    "reason": "低成本封锁进攻路线，保护后方大片经济区",
+    "risk": "驻守部队被敌方主力一口吃掉，隘口失守",
+    "counter": "敌方主力规模明显大于守军，不要在隘口硬守"
+  },
+  {
+    "id": "scout-enemy-hero-position-before-commit",
+    "tags": [
+      "scouting",
+      "risk"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "explore",
+    "situation": "计划发起进攻，敌方英雄位置还在迷雾内",
+    "proposal": "派探路英雄探索敌方可能所在区域",
+    "reason": "确认敌方主力位置，避免撞上埋伏",
+    "risk": "探路单位暴露意图，敌方提前调整防守",
+    "counter": "已经确定敌方主力远在另一侧，可以直接推进"
+  },
+  {
+    "id": "capture-unguarded-enemy-mine-after-taking-town",
+    "tags": [
+      "economy",
+      "timing"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "capture_mine",
+    "situation": "刚刚攻下敌方城镇，周边有无人防守的敌方矿点",
+    "proposal": "副英雄前往占领这些矿",
+    "reason": "切断对手原有经济来源，转化为本方收入",
+    "risk": "副英雄被敌方回防英雄拦截",
+    "counter": "敌方回防路线很短且快，则先放弃外围矿，优先守城"
+  },
+  {
+    "id": "recruit-creature-only-when-needed",
+    "tags": [
+      "economy",
+      "discipline"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "recruit_creature",
+    "situation": "城镇刷出新兵，但是短期没有作战计划",
+    "proposal": "暂时不在本回合招募，把金币留给建造",
+    "reason": "囤兵在城里不会损失，现金用来解锁建筑更有长期价值",
+    "risk": "敌方突然逼近，城内缺少可用部队",
+    "counter": "已经预判下回合就要迎战，则必须招募补齐兵力"
+  },
+  {
+    "id": "artifacts-for-logistics-over-combat-early",
+    "tags": [
+      "artifacts",
+      "timing"
+    ],
+    "phase": [
+      "first-week",
+      "early"
+    ],
+    "action": "visit_object",
+    "situation": "前期可以选择移动力、后勤相关宝物，而非纯攻击防御",
+    "proposal": "优先拾取提升移动力的宝物",
+    "reason": "前期地图扩张节奏比单点战斗力更关键",
+    "risk": "面对强力野怪时输出防御不足，损耗变高",
+    "counter": "马上就要攻坚高守卫巢穴，优先战斗属性宝物"
+  },
+  {
+    "id": "do-not-stack-too-many-different-factions",
+    "tags": [
+      "discipline",
+      "army"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "move_and_hold",
+    "situation": "主力收集了多个不同阵营的兵种，士气容易下降",
+    "proposal": "把异族小兵分流给副英雄或留守城镇，主力尽量同源",
+    "reason": "低士气会导致部队无法行动，降低战斗力",
+    "risk": "分流之后主力总兵力下降",
+    "counter": "异族兵种数量很少，士气惩罚可以忽略，则不用调整"
+  },
+  {
+    "id": "retreat-from-losing-battle-before-wipe",
+    "tags": [
+      "risk",
+      "exile"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "retreat_to_town",
+    "situation": "交战中判断打不赢，还有撤退机会",
+    "proposal": "英雄选择撤退，返回安全城镇",
+    "reason": "保住英雄主体和核心部队，避免直接崩盘流亡",
+    "risk": "输掉战斗并且丢掉外围目标",
+    "counter": "守住城镇是唯一胜利条件，必须死战到底时不撤退"
+  },
+  {
+    "id": "visit-sanctuary-to-safeguard-hero",
+    "tags": [
+      "risk",
+      "scouting"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "visit_object",
+    "situation": "避难所位置可达，英雄面临被追杀风险",
+    "proposal": "英雄访问避难所",
+    "reason": "避难所保护英雄不被攻击，争取时间调整局势",
+    "risk": "消耗移动力，失去继续扩张机会",
+    "counter": "下一回合就可以拿下关键目标，优先推进而不是避险"
+  },
+  {
+    "id": "build-resource-silo-in-secondary-town",
+    "tags": [
+      "economy",
+      "building"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "build_town",
+    "situation": "副城镇稳定安全，资源充足，可以建造资源仓库",
+    "proposal": "副城镇建造资源仓库",
+    "reason": "提升城镇资源产出，长期积累稀有资源",
+    "risk": "资源投入高，短期看不到回报",
+    "counter": "这座副城随时可能被夺回，不要投入长期建筑"
+  },
+  {
+    "id": "plan-move-to-reach-object-next-day",
+    "tags": [
+      "logistics",
+      "timing"
+    ],
+    "phase": [
+      "first-week",
+      "early"
+    ],
+    "action": "move_and_hold",
+    "situation": "目标距离刚好超出本回合移动上限",
+    "proposal": "英雄停在可以第二天一步抵达目标的坐标驻守",
+    "reason": "养步规划，下一回合稳定拿到目标矿/宝物",
+    "risk": "停驻点暴露在敌方侦查路线上",
+    "counter": "停驻位置不安全，则改为回撤到安全点"
+  },
+  {
+    "id": "avoid-fighting-guard-that-cost-more-than-reward",
+    "tags": [
+      "discipline",
+      "risk"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "move_and_hold",
+    "situation": "守卫很强，奖励只是少量资源或低价值宝物",
+    "proposal": "英雄调整路线绕开守卫",
+    "reason": "兵力损失的价值高于奖励，属于负收益交换",
+    "risk": "该守卫封锁唯一通路，长期卡住扩张",
+    "counter": "奖励是国会所需稀有资源或者通往敌方主城通道，则必须拿下"
+  },
+  {
+    "id": "scout-hidden-path-along-edge",
+    "tags": [
+      "scouting",
+      "long-game"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "explore",
+    "situation": "地图边缘还有大片未探明迷雾",
+    "proposal": "安排副英雄沿着地图边缘探索",
+    "reason": "很多隐藏通道、地下入口、宝物点放在地图边缘",
+    "risk": "副英雄远离本方势力范围，遭遇伏击难以救援",
+    "counter": "敌方在边缘活跃，不要单独裸英雄远探"
+  },
+  {
+    "id": "capture-lighthouse-for-naval-movement",
+    "tags": [
+      "economy",
+      "logistics"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "capture_mine",
+    "situation": "海上灯塔守卫可以战胜，本方有海上计划",
+    "proposal": "英雄占领灯塔",
+    "reason": "灯塔提升海上所有英雄移动距离，海运效率提高",
+    "risk": "为了灯塔消耗兵力，陆地节奏变慢",
+    "counter": "本局几乎没有海上作战计划，跳过灯塔"
+  },
+  {
+    "id": "visit-fountain-of-youth-or-statue",
+    "tags": [
+      "artifacts",
+      "magic"
+    ],
+    "phase": [
+      "mid",
+      "late"
+    ],
+    "action": "visit_object",
+    "situation": "魔法喷泉、属性雕像顺路可达，英雄魔法或属性偏低",
+    "proposal": "英雄访问该地图对象",
+    "reason": "补满魔法值或拿到永久属性增益",
+    "risk": "偏离主线，浪费回合节奏",
+    "counter": "敌方主力正在逼近，优先防守或迎击"
+  },
+  {
+    "id": "prioritize-creature-dwelling-over-upgrade-early",
+    "tags": [
+      "building",
+      "timing"
+    ],
+    "phase": [
+      "first-week",
+      "early"
+    ],
+    "action": "build_town",
+    "situation": "首周资源有限，可以选造巢穴或者升级已有兵种",
+    "proposal": "优先建造新生物巢穴，暂不升级",
+    "reason": "新增周产量比少量升级加成更能放大长期兵力",
+    "risk": "未升级兵种基础属性偏弱，清野损耗更高",
+    "counter": "升级之后兵种质变（如大精灵、吸血鬼王）且资金刚好够，则优先升级"
+  },
+  {
+    "id": "upgrade-vampire-to-lord-when-possible-necropolis",
+    "tags": [
+      "army",
+      "building"
+    ],
+    "phase": [
+      "early"
+    ],
+    "action": "build_town",
+    "situation": "仅限墓园，资源足够升级吸血鬼为吸血鬼王",
+    "proposal": "墓园建造吸血鬼升级建筑",
+    "reason": "吸血鬼王吸血复活，大幅提升持续作战能力",
+    "risk": "资源投入高，推迟其他建筑",
+    "counter": "短期没有大规模野怪或交战计划，可以延后升级"
+  },
+  {
+    "id": "upgrade-elf-to-grand-elf-rampart",
+    "tags": [
+      "army",
+      "building"
+    ],
+    "phase": [
+      "early"
+    ],
+    "action": "build_town",
+    "situation": "仅限壁垒，资源足够升级精灵到大精灵",
+    "proposal": "壁垒建造精灵升级建筑",
+    "reason": "大精灵双重射击，前期输出质变",
+    "risk": "木材消耗巨大，卡住经济线",
+    "counter": "周边都是高速近战，远程容易被贴脸压制时延后升级"
+  },
+  {
+    "id": "do-not-buy-all-creatures-every-week",
+    "tags": [
+      "discipline",
+      "economy"
+    ],
+    "phase": [
+      "early",
+      "mid"
+    ],
+    "action": "recruit_creature",
+    "situation": "本周刷兵，但是金币预算还要留给建造和应急",
+    "proposal": "只招募当前作战必需的单位，剩余留在城内",
+    "reason": "保留现金弹性，应对资源交换、魔法行会、紧急修建筑",
+    "risk": "留在城里的兵有被夺走风险，如果城镇失守",
+    "counter": "确定下周会遭遇大战且城镇安全，则全额招募"
+  },
+  {
+    "id": "move-and-hold-on-bridge-chokepoint",
+    "tags": [
+      "defence",
+      "risk"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "move_and_hold",
+    "situation": "桥梁是唯一通道，我方兵力适合守桥",
+    "proposal": "主力移动到桥头坐标驻守",
+    "reason": "狭窄地形限制敌方同时投入兵力，降低防守压力",
+    "risk": "敌方使用传送或飞行单位绕过桥头",
+    "counter": "敌方拥有大量飞行部队，则桥头封锁价值有限"
+  },
+  {
+    "id": "scout-garrison-before-attack",
+    "tags": [
+      "scouting",
+      "risk"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "explore",
+    "situation": "中立要塞、玩家要塞还在迷雾后，计划进攻",
+    "proposal": "探路英雄先探索要塞位置，看清守军规模",
+    "reason": "避免主力撞上远超预估的守军",
+    "risk": "探路被要塞守军消灭",
+    "counter": "要塞守军已知偏弱，主力可以直接推进"
+  },
+  {
+    "id": "retreat-to-town-to-heal-via-week-reset",
+    "tags": [
+      "defence",
+      "timing"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "retreat_to_town",
+    "situation": "主力损失较重，距离周一刷新很近且暂时没有敌人威胁",
+    "proposal": "主力撤回安全城镇等待周一",
+    "reason": "新一周兵力补充，可以修复战力缺口",
+    "risk": "放弃前线压力，敌方自由扩张",
+    "counter": "敌方马上就要攻城，不能后撤等待"
+  },
+  {
+    "id": "long-game-build-magic-guild-all-levels-if-magic-focused",
+    "tags": [
+      "magic",
+      "building",
+      "long-game"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "build_town",
+    "situation": "本方核心英雄是法师，资源充足，魔法行会未满级",
+    "proposal": "主城逐级升级魔法行会",
+    "reason": "拿到高阶魔法如回城、连锁闪电、末日审判等决胜魔法",
+    "risk": "资源消耗巨大，挤占高级兵种预算",
+    "counter": "本局是纯兵力碾压打法，魔法只是辅助，则不用升满"
+  },
+  {
+    "id": "avoid-chasing-decoy-hero",
+    "tags": [
+      "discipline",
+      "risk"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "move_and_hold",
+    "situation": "敌方小英雄引诱本方主力追击，敌方主力在另一侧",
+    "proposal": "主力停止追击诱饵，维持在关键战略点位",
+    "reason": "防止被调虎离山，丢掉城镇和矿点",
+    "risk": "放走可以击杀的敌方英雄",
+    "counter": "确认敌方没有其他主力部队，且击杀该英雄收益足够，则可以追击"
+  },
+  {
+    "id": "visit-merchant-to-sell-unwanted-artifacts",
+    "tags": [
+      "artifacts",
+      "economy"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "visit_object",
+    "situation": "地图有宝物商人，英雄身上低价值无用宝物较多",
+    "proposal": "英雄访问商人卖出无用宝物",
+    "reason": "转化为金币，补齐当前资金缺口",
+    "risk": "卖出的宝物后续组合成套装组件，造成损失",
+    "counter": "该宝物是套装组件，保留不要出售"
+  },
+  {
+    "id": "capture-gold-dragon-other-high-value-dwelling-late",
+    "tags": [
+      "army",
+      "long-game"
+    ],
+    "phase": [
+      "mid",
+      "late"
+    ],
+    "action": "capture_mine",
+    "situation": "后期主力足够强，可以拿下七级野外巢穴",
+    "proposal": "主力前往占领野外七级生物巢穴",
+    "reason": "稳定每周顶级兵力增量，拉开决战兵力差距",
+    "risk": "攻坚损失巨大，决战窗口延后",
+    "lossCounter": "距离最终决战只有很短时间，来不及拿到多周产量，则放弃",
+    "counter": "距离最终决战只有很短时间，来不及拿到多周产量，则放弃"
+  },
+  {
+    "id": "do-not-overbuild-many-secondary-towns",
+    "tags": [
+      "discipline",
+      "economy"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "build_town",
+    "situation": "手里已经有多座副城，资源分散，难以全部供养",
+    "proposal": "副城只保证基础金币产出，不铺开大量高级建筑",
+    "reason": "多城同时建造会快速吸干资源，全部发育不良",
+    "risk": "副城防御薄弱，容易被逐个夺取",
+    "counter": "地图资源极度富足且安全，可以全面发展副城"
+  },
+  {
+    "id": "scout-for-town-portal-targets",
+    "tags": [
+      "scouting",
+      "magic",
+      "long-game"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "explore",
+    "situation": "英雄拥有回城魔法，需要确认安全传送落点",
+    "proposal": "持续探明本方各个城镇周边局势",
+    "reason": "回城需要已知城镇坐标作为落点，防止传送到危险位置",
+    "risk": "分散探图精力，减缓扩张节奏",
+    "counter": "所有本方城镇都已经完全探明，则停止额外探落点"
+  },
+  {
+    "id": "move-and-hold-to-protect-siege-window",
+    "tags": [
+      "offence",
+      "timing"
+    ],
+    "phase": [
+      "mid"
+    ],
+    "action": "move_and_hold",
+    "situation": "已经预判下一回合可以攻城，本回合移动力用完",
+    "proposal": "英雄停在距离敌方城镇一步可达的坐标驻守",
+    "reason": "锁定下一回合攻城窗口，不给对手调整防守时间",
+    "risk": "停驻位置暴露，敌方提前增援城镇",
+    "counter": "敌方增援路线很短，应当暂缓靠近等待优势更大时再进攻"
+  }
+]

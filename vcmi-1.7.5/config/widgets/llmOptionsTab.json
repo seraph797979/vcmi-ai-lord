@@ -1,0 +1,707 @@
+{
+	"library": "config/widgets/settings/library.json",
+	"items": [
+		{
+			"name": "background",
+			"type": "picture",
+			"image": "RANMAPBK",
+			"position": {
+				"x": 0,
+				"y": 6
+			}
+		},
+		{
+			"name": "textureCampaignOverdraw",
+			"type": "texture",
+			"color": "blue",
+			"image": "DIBOXBCK",
+			"rect": {
+				"x": 391,
+				"y": 14,
+				"w": 82,
+				"h": 569
+			}
+		},
+		{
+			"name": "labelTitle",
+			"type": "label",
+			"font": "big",
+			"alignment": "center",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmTab.title",
+			"position": {
+				"x": 222,
+				"y": 22
+			}
+		},
+		{
+			"name": "labelSubTitle",
+			"type": "multiLineLabel",
+			"font": "tiny",
+			"alignment": "center",
+			"color": "white",
+			"text": "vcmi.optionsTab.llmTab.help",
+			"rect": {
+				"x": 56,
+				"y": 44,
+				"w": 336,
+				"h": 0
+			},
+			"adoptHeight": true
+		},
+		{
+			"name": "sectionHeader0",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "white",
+			"text": "vcmi.optionsTab.group.llmLord",
+			"position": {
+				"x": 60,
+				"y": 76
+			}
+		},
+		{
+			"name": "buttonLlmLordEnabled",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmLordEnabled",
+			"help": "vcmi.optionsTab.llmLordEnabled",
+			"selected": false,
+			"position": {
+				"x": 66,
+				"y": 92
+			}
+		},
+		{
+			"name": "label_buttonLlmLordEnabled",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmLordEnabled.hover",
+			"position": {
+				"x": 104,
+				"y": 95
+			}
+		},
+		{
+			"name": "buttonLlmModeDetect",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmModeDetect",
+			"help": "vcmi.optionsTab.llmModeDetect",
+			"selected": true,
+			"position": {
+				"x": 86,
+				"y": 114
+			}
+		},
+		{
+			"name": "label_buttonLlmModeDetect",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmModeDetect.hover",
+			"position": {
+				"x": 124,
+				"y": 117
+			}
+		},
+		{
+			"name": "buttonLlmModeImmediate",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmModeImmediate",
+			"help": "vcmi.optionsTab.llmModeImmediate",
+			"selected": false,
+			"position": {
+				"x": 86,
+				"y": 136
+			}
+		},
+		{
+			"name": "label_buttonLlmModeImmediate",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmModeImmediate.hover",
+			"position": {
+				"x": 124,
+				"y": 139
+			}
+		},
+		{
+			"name": "buttonLlmAllianceMode",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmAllianceMode",
+			"help": "vcmi.optionsTab.llmAllianceMode",
+			"selected": false,
+			"position": {
+				"x": 86,
+				"y": 158
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmAllianceMode",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmAllianceMode.hover",
+			"position": {
+				"x": 124,
+				"y": 161
+			}
+		},
+		{
+			"name": "buttonLlmLordCouncil",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmLordCouncil",
+			"help": "vcmi.optionsTab.llmLordCouncil",
+			"selected": false,
+			"position": {
+				"x": 104,
+				"y": 180
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmLordCouncil",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmLordCouncil.hover",
+			"position": {
+				"x": 142,
+				"y": 183
+			}
+		},
+		{
+			"name": "buttonLlmLordCouncilDay1",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmLordCouncilDay1",
+			"help": "vcmi.optionsTab.llmWeekday1",
+			"selected": false,
+			"position": {
+				"x": 104,
+				"y": 196
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmLordCouncilDay1",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmWeekday1",
+			"position": {
+				"x": 120,
+				"y": 199
+			}
+		},
+		{
+			"name": "buttonLlmLordCouncilDay2",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmLordCouncilDay2",
+			"help": "vcmi.optionsTab.llmWeekday2",
+			"selected": false,
+			"position": {
+				"x": 142,
+				"y": 196
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmLordCouncilDay2",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmWeekday2",
+			"position": {
+				"x": 158,
+				"y": 199
+			}
+		},
+		{
+			"name": "buttonLlmLordCouncilDay3",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmLordCouncilDay3",
+			"help": "vcmi.optionsTab.llmWeekday3",
+			"selected": false,
+			"position": {
+				"x": 180,
+				"y": 196
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmLordCouncilDay3",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmWeekday3",
+			"position": {
+				"x": 196,
+				"y": 199
+			}
+		},
+		{
+			"name": "buttonLlmLordCouncilDay4",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmLordCouncilDay4",
+			"help": "vcmi.optionsTab.llmWeekday4",
+			"selected": false,
+			"position": {
+				"x": 218,
+				"y": 196
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmLordCouncilDay4",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmWeekday4",
+			"position": {
+				"x": 234,
+				"y": 199
+			}
+		},
+		{
+			"name": "buttonLlmLordCouncilDay5",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmLordCouncilDay5",
+			"help": "vcmi.optionsTab.llmWeekday5",
+			"selected": false,
+			"position": {
+				"x": 256,
+				"y": 196
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmLordCouncilDay5",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmWeekday5",
+			"position": {
+				"x": 272,
+				"y": 199
+			}
+		},
+		{
+			"name": "buttonLlmLordCouncilDay6",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmLordCouncilDay6",
+			"help": "vcmi.optionsTab.llmWeekday6",
+			"selected": false,
+			"position": {
+				"x": 294,
+				"y": 196
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmLordCouncilDay6",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmWeekday6",
+			"position": {
+				"x": 310,
+				"y": 199
+			}
+		},
+		{
+			"name": "buttonLlmLordCouncilDay7",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmLordCouncilDay7",
+			"help": "vcmi.optionsTab.llmWeekday7",
+			"selected": true,
+			"position": {
+				"x": 332,
+				"y": 196
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmLordCouncilDay7",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmWeekday7",
+			"position": {
+				"x": 348,
+				"y": 199
+			}
+		},
+		{
+			"name": "sectionHeader1",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "white",
+			"text": "vcmi.optionsTab.group.tier",
+			"position": {
+				"x": 60,
+				"y": 226
+			}
+		},
+		{
+			"name": "buttonLlmTierNone",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmTierNone",
+			"help": "vcmi.optionsTab.llmTierNone",
+			"selected": true,
+			"position": {
+				"x": 66,
+				"y": 242
+			}
+		},
+		{
+			"name": "label_buttonLlmTierNone",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmTierNone.hover",
+			"position": {
+				"x": 104,
+				"y": 245
+			}
+		},
+		{
+			"name": "buttonLlmTierLow",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmTierLow",
+			"help": "vcmi.optionsTab.llmTierLow",
+			"selected": false,
+			"position": {
+				"x": 66,
+				"y": 261
+			}
+		},
+		{
+			"name": "label_buttonLlmTierLow",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmTierLow.hover",
+			"position": {
+				"x": 104,
+				"y": 264
+			}
+		},
+		{
+			"name": "buttonLlmTierMedium",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmTierMedium",
+			"help": "vcmi.optionsTab.llmTierMedium",
+			"selected": false,
+			"position": {
+				"x": 66,
+				"y": 280
+			}
+		},
+		{
+			"name": "label_buttonLlmTierMedium",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmTierMedium.hover",
+			"position": {
+				"x": 104,
+				"y": 283
+			}
+		},
+		{
+			"name": "buttonLlmTierHigh",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmTierHigh",
+			"help": "vcmi.optionsTab.llmTierHighDisabled",
+			"selected": false,
+			"position": {
+				"x": 66,
+				"y": 299
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmTierHigh",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmTierHighDisabled.hover",
+			"position": {
+				"x": 104,
+				"y": 302
+			}
+		},
+		{
+			"name": "sectionHeader2",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "white",
+			"text": "vcmi.optionsTab.group.memory",
+			"position": {
+				"x": 60,
+				"y": 312
+			}
+		},
+		{
+			"name": "buttonLlmLongTermMemory",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmLongTermMemory",
+			"help": "vcmi.optionsTab.llmLongTermMemory",
+			"selected": true,
+			"position": {
+				"x": 66,
+				"y": 328
+			}
+		},
+		{
+			"name": "label_buttonLlmLongTermMemory",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmLongTermMemory.hover",
+			"position": {
+				"x": 104,
+				"y": 331
+			}
+		},
+		{
+			"name": "buttonLlmCouncilMode",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmCouncilMode",
+			"help": "vcmi.optionsTab.llmCouncilMode",
+			"selected": false,
+			"position": {
+				"x": 66,
+				"y": 350
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmCouncilMode",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmCouncilMode.hover",
+			"position": {
+				"x": 104,
+				"y": 353
+			}
+		},
+		{
+			"name": "buttonLlmCouncilModeDay1",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmCouncilModeDay1",
+			"help": "vcmi.optionsTab.llmWeekday1",
+			"selected": false,
+			"position": {
+				"x": 104,
+				"y": 370
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmCouncilModeDay1",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmWeekday1",
+			"position": {
+				"x": 120,
+				"y": 373
+			}
+		},
+		{
+			"name": "buttonLlmCouncilModeDay2",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmCouncilModeDay2",
+			"help": "vcmi.optionsTab.llmWeekday2",
+			"selected": false,
+			"position": {
+				"x": 142,
+				"y": 370
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmCouncilModeDay2",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmWeekday2",
+			"position": {
+				"x": 158,
+				"y": 373
+			}
+		},
+		{
+			"name": "buttonLlmCouncilModeDay3",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmCouncilModeDay3",
+			"help": "vcmi.optionsTab.llmWeekday3",
+			"selected": false,
+			"position": {
+				"x": 180,
+				"y": 370
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmCouncilModeDay3",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmWeekday3",
+			"position": {
+				"x": 196,
+				"y": 373
+			}
+		},
+		{
+			"name": "buttonLlmCouncilModeDay4",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmCouncilModeDay4",
+			"help": "vcmi.optionsTab.llmWeekday4",
+			"selected": false,
+			"position": {
+				"x": 218,
+				"y": 370
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmCouncilModeDay4",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmWeekday4",
+			"position": {
+				"x": 234,
+				"y": 373
+			}
+		},
+		{
+			"name": "buttonLlmCouncilModeDay5",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmCouncilModeDay5",
+			"help": "vcmi.optionsTab.llmWeekday5",
+			"selected": false,
+			"position": {
+				"x": 256,
+				"y": 370
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmCouncilModeDay5",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmWeekday5",
+			"position": {
+				"x": 272,
+				"y": 373
+			}
+		},
+		{
+			"name": "buttonLlmCouncilModeDay6",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmCouncilModeDay6",
+			"help": "vcmi.optionsTab.llmWeekday6",
+			"selected": false,
+			"position": {
+				"x": 294,
+				"y": 370
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmCouncilModeDay6",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmWeekday6",
+			"position": {
+				"x": 310,
+				"y": 373
+			}
+		},
+		{
+			"name": "buttonLlmCouncilModeDay7",
+			"type": "toggleButton",
+			"image": "lobby/checkbox",
+			"callback": "setLlmCouncilModeDay7",
+			"help": "vcmi.optionsTab.llmWeekday7",
+			"selected": true,
+			"position": {
+				"x": 332,
+				"y": 370
+			},
+			"disabled": true
+		},
+		{
+			"name": "label_buttonLlmCouncilModeDay7",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.llmWeekday7",
+			"position": {
+				"x": 348,
+				"y": 373
+			}
+		}
+	]
+}

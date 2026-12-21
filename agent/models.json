@@ -1,0 +1,29 @@
+{
+  "active": "deepseek-account",
+  "providers": [
+    {
+      "id": "deepseek-account",
+      "name": "DeepSeek (account)",
+      "baseUrl": "https://api.deepseek.com",
+      "apiKeyEnv": "LLM_API_KEY",
+      "authHeader": "x-dsh-auth-token",
+      "model": "deepseek-flash",
+      "reasoningEffort": "low",
+      "thinkingMode": "disabled",
+      "temperature": 0.2,
+      "maxTokens": 8192
+    },
+    {
+      "id": "amd",
+      "name": "AMD Radeon",
+      "baseUrl": "https://developer.amd.com.cn/radeon/api/v1",
+      "apiKeyEnv": "AMD_API_KEY",
+      "authHeader": "authorization",
+      "model": "DeepSeek-V4.1-Flash",
+      "reasoningEffort": "low",
+      "thinkingMode": "disabled",
+      "temperature": 0.2,
+      "maxTokens": 8192
+    }
+  ]
+}

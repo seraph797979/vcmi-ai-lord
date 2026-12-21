@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "note": "Engine hard rules are NOT injected into the prompt: the executor enforces them. Only strategic axioms live here, and they stay short on purpose so they survive context compression.",
+  "axioms": [
+    "The game advances one day per turn; a week is seven days.",
+    "Every Monday, towns and external dwellings refresh their recruitable creatures.",
+    "A captured mine starts producing resources on the following turn.",
+    "Crossing regions takes multiple turns; travel time is a real cost.",
+    "Losing every town means exile; the only legal goal then is to capture one.",
+    "A faction that owns towns accumulates troops over time; neutral stacks do not grow."
+  ]
+}
